@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaSript</title>
+</head>
+<body>
+    <!-- Javasript Dynamic content by ID  -->
+      <p id="bit"></p>  
+     <P id="sathy"></P>
+     <script>
+        document.getElementById("bit").innerHTML="BANNARI AMMAN" 
+        document.getElementById("sathy").innerHTML="Atonamous college"
+     </script> 
+
+
+     <!-- update the element by ID --> 
+      <p id="bit">Bnnari Amman Institute of technology</p> 
+      <script>
+        const element=document.getElementById("bit"); 
+        element.innerHTML="Amypo Technologies Pvt Ltd";
+      </script>
+
+
+      <!-- Javascript dynamic image changes -->
+        <img id="image" src="images/Untitled1.jpeg" alt="Himalayan">  
+       
+        <p id="date"></p>
+        <script>
+            document.getElementById("image").src="images/Untitled2.jpeg" 
+            document.getElementById("date").innerHTML=Date()
+        </script> 
+   
+
+         <button onclick="alert('hi everyone')">button</button> 
+
+         <!-- Javascript dynamic images -->
+
+        <button onclick="click1()">button</button>  
+          
+          <button onclick="click2()">button2</button>  
+      <script>  
+      function click1(){
+         document.getElementById("image").src="images/Untitled2.jpeg" 
+      }
+      function click2(){
+         document.getElementById("image").src="images/Untitled1.jpeg" 
+      }
+
+      </script> 
+
+
+        <form action="" onsubmit="return validateform()">  
+        <label for="name">Name</label> 
+        <input type="text" id="name" name="nmae"> 
+
+        <input type="submit" value="Submit"> 
+ </form>
+        <script>
+            function validateform(){
+                const name=document.getElementById("name").value 
+                if(name==""){
+                    alert('fill the required name') 
+                    return false;
+                }
+            }
+        </script> 
+
+
+        <p id="hello">Bannari Amman Institute of technology</p> 
+        <script>
+            document.getElementById("hello").style.color="red"
+            document.getElementById("hello").style.color="red"
+        </script> 
+     
+
+</body>
+</html>
